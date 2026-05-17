@@ -19,6 +19,9 @@ The system extracts prescription text using OCR, detects medicine-related entiti
 ### Medicine Search
 <img src="https://github.com/user-attachments/assets/57b545cc-0513-42e3-aa9c-75e445b8aad2" width="720" alt="Medicine search result" />
 
+Conference Certificate 
+
+<img width="720"  alt="cert" src="https://github.com/user-attachments/assets/cdb7c7d0-9bb1-4d09-93d6-24994b0363b3" />
 
 ---
 
